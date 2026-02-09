@@ -1,0 +1,17 @@
+# env
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# data (generado)
+data/raw/*
+data/processed/*
+data/outputs/*
+spotify_s3/*
+data/s3_download/*
+
+# deja carpetas pero sin datos
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/outputs/.gitkeep
